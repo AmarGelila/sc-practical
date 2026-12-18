@@ -11,3 +11,14 @@
 # Classification Problem
 
 [Breast Cancer Wisconsin](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_breast_cancer.html)
+
+# Project Steps
+
+1. Find a problem
+2. Choose 5 Mealpy Alogrithms sutiable for the problem
+3. Apply Algorithms to the problem
+4. Run with different random seeds
+5. Compare Alogrithms based on best avg, worst fitness and standard deviation
+6. Plot convergence curves
+7. Conduct Wilcoxon statistical test to determine if the difference between alogrithms is signficant
+8. Summarize all results in tables
